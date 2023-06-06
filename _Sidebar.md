@@ -28,3 +28,4 @@
 [👤 Mark Mellen](#)  
 
 ## ✨ Extra's
+[.gitignore](https://github.com/Sascha-davidson/proof-of-concept/wiki/.gitignore)
