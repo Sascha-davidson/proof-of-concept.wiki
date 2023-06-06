@@ -15,8 +15,12 @@ Ook heb ik gezamenlijk met mijn klas een [miro board](httpsmiro.comappboarduXjVM
 
 ### Bezoek de opdrachtgever
 Vandaag ben ik bij mijn nieuwe opdrachtgever (Simplicate) langs gegaan om een briefing te krijgen van de opdracht die ik voor hun ga maken. In deze briefing kreeg ik te horen & zien wat doet Simplicate, wat de bedoeling is van wat ik ga maken, waarvoor wordt het gebruikt, een bestaande ontwerp & een demo omgeving waar ik in kan werken. Bij deze presentatie waren 5 medewerkers van Simpliciter aanwezig, 3 van Amsterdam en 2 uit Utrecht. Tijdens deze presentatie heb ik notities gemaakt in mijn schetsboek. Hierin heb ik vragen en belangrijke notities geschreven, dit was handig want ik kon niet alles uit de briefing lezen (de briefing die is opgestuurd). 
- Hier kan je de briefing lezen die is opgestuurd [Simplicate Narrowcasting (FDND opdracht).pdf ](httpsgithub.comSascha-davidsonproof-of-conceptblobmainpublicbriefing-debriefingbriefingSimplicate%20Narrowcasting%20(FDND%20opdracht).pdf)
- Hier kan je de debriefing lezen die ik heb gemaakt [debriefing Simplicate narrowcasting app.pdf](httpsgithub.comSascha-davidsonproof-of-conceptblobmainpublicbriefing-debriefingdebriefingdebriefing%20Simplicate%20narrowcasting%20app.pdf)
+
+## 📅 6 juni 2023
+### debriefing
+Vandaag heb ik de debriefing geschreven naar Simplicate. 
+* Hier kan je de briefing lezen die is opgestuurd [Simplicate Narrowcasting (FDND opdracht).pdf](https://github.com/Sascha-davidson/proof-of-concept/blob/main/public/briefing-debriefing-display/briefing/Simplicate-Narrowcasting-(FDND-opdracht)-display.pdf)
+* Hier kan je de debriefing lezen die ik heb gemaakt [debriefing Simplicate narrowcasting app.pdf](https://github.com/Sascha-davidson/proof-of-concept/blob/main/public/briefing-debriefing-display/debriefing/debriefing-Simplicate-narrowcasting-app-display.pdf)
 
 Hieronder kan je een foto zien van mijn debriefing
 
