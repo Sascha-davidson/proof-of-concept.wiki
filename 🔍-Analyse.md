@@ -1,6 +1,6 @@
 ## 📅 5 juni 2023
 ### The development Lifecycle
-Vandaag heb ik met mijn klasgenoten in [miro](https://miro.com/app/board/uXjVMBlfNHg=/) de dingen die wij geleerd hebben gelinkt aan de development Lifecycle. IK heb leerprocessen toegevoegd aan deze lijst & een eigen lijst bijgehouden in mijn schetsboek. Ik heb een eigen lijst gemaakt waar geen dingen dubbel staan en mooi in een rij zodat het overzichtelijker is. Ook is het fijn dat ik de lijst in mijn schetsboek heb staan, op deze manier heb ik het altijd bij de hand. Hieronder zie je de foto van de [miro board](https://miro.com/app/board/uXjVMBlfNHg=/) zien:
+Vandaag heb ik met mijn klasgenoten in [miro board](https://miro.com/app/board/uXjVMBlfNHg=/) de dingen die wij geleerd hebben gelinkt aan de development Lifecycle. IK heb leerprocessen toegevoegd aan deze lijst & een eigen lijst bijgehouden in mijn schetsboek. Ik heb een eigen lijst gemaakt waar geen dingen dubbel staan en mooi in een rij zodat het overzichtelijker is. Ook is het fijn dat ik de lijst in mijn schetsboek heb staan, op deze manier heb ik het altijd bij de hand. Hieronder zie je de foto van de [miro board](https://miro.com/app/board/uXjVMBlfNHg=/) zien:
 
 <img width="100%" alt="van de miro board" src="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/b1f9b1e0-7ca6-4070-a70b-535db0619939">
 
