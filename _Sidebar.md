@@ -1,11 +1,10 @@
 
 <a href="https://github.com/Sascha-davidson/proof-of-concept/wiki">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/e8468b88-46d7-4f9a-a4c0-f86a8bd7d1bf">
-  <img alt="logo Vervoerregio Amsterdam" src="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/a9efa14a-37e0-4951-a4ca-8ec39d166a22">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/9cbdcb0b-8743-4d28-8a32-68cfd2d0d09f">
+  <img alt="logo Simplecate" src="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/c46b91bb-0999-4c04-9b3f-17fe2c96f309">
 </picture>
 </a>
-
 
 ## 🔃 Development Lifecycle
 
