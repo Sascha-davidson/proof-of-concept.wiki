@@ -1,6 +1,6 @@
 ## 📅 5 juni 2023
 ### The development Lifecycle
-Vandaag heb ik met mijn klasgenoten in [miro](httpsmiro.comappboarduXjVMBlfNHg=) de dingen die wij geleerd hebben gelinkt aan de development Lifecycle. IK heb leerprocessen toegevoegd aan deze lijst & een eigen lijst bijgehouden in mijn schetsboek. Ik heb een eigen lijst gemaakt waar geen dingen dubbel staan en mooi in een rij zodat het overzichtelijker is. Ook is het fijn dat ik de lijst in mijn schetsboek heb staan, op deze manier heb ik het altijd bij de hand. Hieronder zie je de foto van de [miro board](httpsmiro.comappboarduXjVMBlfNHg=) zien:
+Vandaag heb ik met mijn klasgenoten in [miro](https://miro.com/app/board/uXjVMBlfNHg=/) de dingen die wij geleerd hebben gelinkt aan de development Lifecycle. IK heb leerprocessen toegevoegd aan deze lijst & een eigen lijst bijgehouden in mijn schetsboek. Ik heb een eigen lijst gemaakt waar geen dingen dubbel staan en mooi in een rij zodat het overzichtelijker is. Ook is het fijn dat ik de lijst in mijn schetsboek heb staan, op deze manier heb ik het altijd bij de hand. Hieronder zie je de foto van de [miro board](https://miro.com/app/board/uXjVMBlfNHg=/) zien:
 
 <img width="100%" alt="van de miro board" src="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/b1f9b1e0-7ca6-4070-a70b-535db0619939">
 
@@ -9,7 +9,7 @@ Vandaag heb ik met mijn klasgenoten in [miro](httpsmiro.comappboarduXjVMBlfNHg=)
 <img width="49%" alt="van mijn schetsen" src="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/356e5852-c74b-478f-80fe-ff9f85f5b691">
 
 ### Gedragsindicatoren
-Ook heb ik gezamenlijk met mijn klas een [miro board](httpsmiro.comappboarduXjVMBlfNHg=) ingevuld met de Gedragsindicatoren voor de ontwikkel document. Op deze manier kunnen wij elkaar helpen met een goede ontwikkel document maken. Ik heb de linkerkant ingevuld, hier omschrijf je de leervraag. In de foto hier onder kan je de [miro board](httpsmiro.comappboarduXjVMBlfNHg=) zien:
+Ook heb ik gezamenlijk met mijn klas een [miro board](https://miro.com/app/board/uXjVMBlfNHg=/) ingevuld met de Gedragsindicatoren voor de ontwikkel document. Op deze manier kunnen wij elkaar helpen met een goede ontwikkel document maken. Ik heb de linkerkant ingevuld, hier omschrijf je de leervraag. In de foto hier onder kan je de [miro board](https://miro.com/app/board/uXjVMBlfNHg=/) zien:
 
 <img width="100%" alt="van de miro board" src="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/c81ef22f-3270-4b5f-bcfa-46c736009e76">
 
