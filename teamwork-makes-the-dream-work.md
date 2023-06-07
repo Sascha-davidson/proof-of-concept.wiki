@@ -1,1 +1,2 @@
-test
+## 📅 7 juni 2023
+Vandaag heb ik samen met de andere studenten die voor simplicate werken onze project board bekeken. In het project board maken we opdrachten die wij gaan & willen maken. Deze opdrachten geven we een een cijfer voor de moeilijkheid, dit doen we met de fibonacci sequence (nummer 1, 2, 3, 5, 8, 13, 21 & ∞).
