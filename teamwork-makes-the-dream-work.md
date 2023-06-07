@@ -8,4 +8,4 @@ zo kan het er uit zien:
 * MoSCoW (MSCW) voor hoe belangrijk het is
 * ID om de userstory te filteren
 
-<img width="300" alt="foto van project task" src="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/a49a429e-00fc-4011-9753-0ff43be1670a">
+<img width="100%" alt="foto van project task" src="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/a49a429e-00fc-4011-9753-0ff43be1670a">
