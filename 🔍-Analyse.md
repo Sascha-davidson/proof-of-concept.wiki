@@ -16,11 +16,9 @@ Ook heb ik gezamenlijk met mijn klas een [miro board](https://miro.com/app/board
 ### Bezoek de opdrachtgever
 Vandaag ben ik bij mijn nieuwe opdrachtgever (Simplicate) langs gegaan om een briefing te krijgen van de opdracht die ik voor hun ga maken. In deze briefing kreeg ik te horen & zien wat doet Simplicate, wat de bedoeling is van wat ik ga maken, waarvoor wordt het gebruikt, een bestaande ontwerp & een demo omgeving waar ik in kan werken. Bij deze presentatie waren 5 medewerkers van Simpliciter aanwezig, 3 van Amsterdam en 2 uit Utrecht. Tijdens deze presentatie heb ik notities gemaakt in mijn schetsboek. Hierin heb ik vragen en belangrijke notities geschreven, dit was handig want ik kon niet alles uit de briefing lezen (de briefing die is opgestuurd). De volgende notities heb ik gemaakt bij de presentatie:
 
-![20230607_143128](https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/f4cc273f-2317-4762-b22e-1e06cbbce58e)
-![20230607_143139](https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/f3f0fba2-66f4-46f7-b686-a05b20736bf4)
-![20230607_143153](https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/55b1c34b-5cd2-42a0-8abc-cff217abec87)
-<img width="100%" alt="debriefing Simplicate narrowcasting app" src="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/c8df72fb-1d42-47e0-ac01-6760f508d2f4">
-<img width="100%" alt="debriefing Simplicate narrowcasting app" src="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/c8df72fb-1d42-47e0-ac01-6760f508d2f4">
+<img width="33%" alt="schetsboek notatie van presentatie pagina 1" src="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/f4cc273f-2317-4762-b22e-1e06cbbce58e">
+<img width="33%" alt="schetsboek notatie van presentatie pagina 2" src="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/f3f0fba2-66f4-46f7-b686-a05b20736bf4">
+<img width="33%" alt="schetsboek notatie van presentatie pagina 3" src="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/55b1c34b-5cd2-42a0-8abc-cff217abec87">
 
 ## 📅 6 juni 2023
 ### debriefing
