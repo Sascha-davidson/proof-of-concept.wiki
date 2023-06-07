@@ -28,5 +28,5 @@
 [👤 Mark Mellen](#)  
 
 ## ✨ Extra's
-[🙈 .gitignore](https://github.com/Sascha-davidson/proof-of-concept/wiki/.gitignore)
+[🙈 .gitignore](https://github.com/Sascha-davidson/proof-of-concept/wiki/.gitignore)  
 [👥 Teamwork makes the dream work](https://github.com/Sascha-davidson/proof-of-concept/wiki/teamwork-makes-the-dream-work)
