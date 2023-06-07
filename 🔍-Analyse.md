@@ -28,4 +28,4 @@ Vandaag heb ik de debriefing geschreven naar Simplicate.
 
 Hieronder kan je een foto zien van mijn debriefing
 
-<img width="100%" alt="debriefing Simplicate narrowcasting app" src="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/edc09aa4-7bcc-4c0e-86a8-38aa34deaf3a">
+<img width="100%" alt="debriefing Simplicate narrowcasting app" src="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/84a60f16-4ea5-4e56-83a5-7393c9a8f0e4">
