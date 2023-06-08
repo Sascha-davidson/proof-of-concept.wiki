@@ -9,3 +9,6 @@ Deze methode heb ik uitgelegd aan mijn groepsleden (dit zijn: [ArexanK](https://
 zo kan het er uit zien:
 
 <img width="100%" alt="foto van project task" src="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/a49a429e-00fc-4011-9753-0ff43be1670a">
+
+## 📅 8 juni 2023
+Vandaag kijken [Danique de Jong](https://github.com/Daniquedejong) & ik naar de "CSS DAY" op school. Tijdens het kijken heb ik haar geholpen met de server online zeten. Ik ben ook niet super goed met de server, maar het leukte me om haar te helpen de server te maken. Ook geeft ik haar allemaal tip & technieken de ze haarzelf kan maken, zoals: `Calc( )` om een berekening in de breedte te doen.
