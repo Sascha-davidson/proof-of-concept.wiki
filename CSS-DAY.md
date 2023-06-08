@@ -1,1 +1,6 @@
-test
+Ik ben niet naar CSS DAY gegaan, maar ik organiseer een live stream zodat ik en mijn medestudenten deze event kunnen bekijken.
+
+## CSS DAY 1
+Vandaag is er maar 1 student op school gekomen, dit is [Danique de Jong](https://github.com/Daniquedejong). Samen hebben we deels naar de stream gekeken en gewerkt aan onze opdracht. Verder is niemand op school gekommen.
+
+<img width="100%" alt="foto van een lege klas" src="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/7fca31ed-5bba-4173-a29a-a90f8217a3e0">
