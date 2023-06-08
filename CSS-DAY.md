@@ -6,3 +6,5 @@ Vandaag is er maar 1 student op school gekomen, dit is [Danique de Jong](https:/
 <img width="100%" alt="foto van mijzelf voor de presentatie video" src="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/033b758e-87e7-4e8f-9af0-53d334ab2a48">
 
 <img width="100%" alt="foto van een lege klas" src="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/7fca31ed-5bba-4173-a29a-a90f8217a3e0">
+
+## CSS DAY 2
