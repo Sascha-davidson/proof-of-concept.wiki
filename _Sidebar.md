@@ -30,4 +30,4 @@
 ## ✨ Extra's
 [🙈 .gitignore](https://github.com/Sascha-davidson/proof-of-concept/wiki/.gitignore)  
 [👥 Teamwork makes the dream work](https://github.com/Sascha-davidson/proof-of-concept/wiki/teamwork-makes-the-dream-work)  
-[CSS Day 1](https://github.com/Sascha-davidson/proof-of-concept/wiki/CSS-DAY-1)
+[📺 CSS Day 1](https://github.com/Sascha-davidson/proof-of-concept/wiki/CSS-DAY-1)
