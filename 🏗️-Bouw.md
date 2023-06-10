@@ -33,3 +33,11 @@ app.listen(app.get('port'), function () {
 })
 ```
 Nu staat mijn document klaar om in te werken.
+
+
+## 📅 9 juni 2023
+begin gemaakt met bouwen
+
+## 📅 10 juni 2023
+
+background graydiant & menu
