@@ -16,4 +16,6 @@ Ik heb gekeken hoe ik het wil maken, als ik gebruik maak van grid en meerdere bl
 ## 📅 8 juni 2023
 ### breakdown schets
 
-## 📅 5 juni 2023
+## 📅 9 juni 2023
+
+figma ontwerp & onderzoek naar verloop
