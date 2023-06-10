@@ -3,6 +3,8 @@ Ik heb vandaag mijn server opgestart. Dit is iets dat ik lastig vind zo hier wil
 * `npm init` om packege-lock.json te installeren + de documenten lijst ingevuld
 * `npm install` om package.json te installeren
 * `npm install node-package` om node_module te installeren 
+* `npm install` opnieuw gedaan zodat node_module actieve te koppelen met mijn document 
+* onderdelen toegevoegd in `package.json` & `package-lock.json`    
 * een `.gitignore` file gemaakt waar ik node_module niet publish
 
 Nadat ik deze heb geïnstalleerd heb ik mijn index.js & views/index.ejs opgezet zodat het te openen is op het web.
