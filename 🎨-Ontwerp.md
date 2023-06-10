@@ -1,4 +1,4 @@
-## 7 juni 2023
+## 📅 7 juni 2023
 ### voorbeeld ontwerp
 Vandaag ben ik begonnen met ontwerpen. Simplecate heeft ons een voorbeeld ontwerp gegeven die wij kunnen gebruiken voor inspiratie. Deze voorbeeld heb ik ontleed om een goed ontwerp te kunnen maken.  Deze onderzoek kan je hier zien: 
 
@@ -13,5 +13,7 @@ Ik heb gekeken hoe ik het wil maken, als ik gebruik maak van grid en meerdere bl
 
 <img width="100%" alt="foto van mijn onderzoek 4" src="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/79ef4f43-f39f-471f-83ea-953d4cdc1d60">
 
-## 8 juni 2023
+## 📅 8 juni 2023
 ### breakdown schets
+
+## 📅 5 juni 2023
