@@ -147,3 +147,19 @@ Na een halve dag proberen ben ik op de conclusie gekomen dat het niet kan zonder
 
 ## 📅 10 juni 2023
 werkende animatie
+
+📅 13 juni 2023
+test voor vul screen & nosleep
+
+📅 13 juni 2023
+vraag de api op
+
+feature support
+
+📅 14 juni 2023
+verbeterde responsive nav (onodige apectratio verwijderen)
+eerste toevoeging van de api
+content page + responsive design
+
+📅 15 juni 2023
+mobile, tablet & desktop responsive verbetering
