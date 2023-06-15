@@ -73,4 +73,95 @@ body > .background {
 }
 ```
 
+IK heb deze techniek een tweede keer gebruikt voor mijn nav items. Mijn nav heeft veel lastige styling waar ik lang over heb gedaan om het goed te krijgen. Ik wilde mijn nav items perfecte vierkanten maken, dit heb ik gedaan met `aspect-ratio` dit was niet zo makkelijk als het klinkt. Ik kan nu geen tekst meer plaatsen en de background werkt niet gemakkelijk mee. IK had eerste op de nav & ul ook een `aspect-ratio` geplaatste van 5/1, dit maakte het moeilijker dat het hoefde te wezen. Hieronder zie je de code die uiteindelijk werkte + responsieve design (hier heb ik ook me zitten struggelen, maar ik ben blij dat het gelukt is).
+
+```js
+header nav {
+  width: 100%;
+}
+
+header .menu-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.2em;
+  padding: 0.5em;
+}
+
+header nav ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  width: fit-content;
+  justify-content: space-between;
+  position: relative;
+  width: 100%;
+}
+
+header nav li {
+  list-style-type: none;
+  z-index: 2;
+}
+
+header nav ul > .background {
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: var(--border-radius);
+  position: absolute;
+  height: 100%;
+  width: 20%;
+  top: 0;
+  left: 0;
+  transition: all 2s ease-in-out;
+}
+
+header nav li button {
+  padding: 0.5em;
+  border: none;
+  background: none;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  border-radius: var(--border-radius);
+}
+
+header nav li button:is(:hover, :focus) {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+@media (min-width: 640px) {
+  header nav li svg {
+    height: 3em;
+  }
+}
+
+@media (min-width: 850px) {
+  header nav ul {
+    justify-content: flex-end;
+    width: auto;
+  }
+}
+
+@media (min-width: 1400px) {
+  header nav {
+    height: 91px;
+    width: fit-content;
+    aspect-ratio: 5/1;
+    max-height: unset;
+  }
+
+  header nav ul {
+    width: 100%;
+    height: 100%;
+  }
+
+  header nav li {
+    aspect-ratio: 1;
+  }
+
+  header nav li svg {
+    height: auto;
+    min-height: 8var (--border-radius);
+  }
+}
+```
+
 ## 📅 10 juni 2023
