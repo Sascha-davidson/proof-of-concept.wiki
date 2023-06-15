@@ -38,8 +38,39 @@ Nu staat mijn document klaar om in te werken.
 
 
 ## 📅 9 juni 2023
-begin gemaakt met bouwen
+### begin van mijn website
+Vandaag ben ik begonnen met mijn website maken. ik heb eerst de juiste DOM structuur gemaakt, nu staan mijn elementen op de goede plekken met basis stijling. 
 
-## 📅 10 juni 2023
+Ik ben begonnen met de background te doen. Dit is een eigen div die de hele pagina opvult, deze heb ik naar de achtergrond gezet. De hoogte & breete is het formaat van de scherm, het heeft een `background-size` om de achtergrond groter te maken dan het formaat dat je ziet. Nu kan ik met deze element de background animeren.
 
 background graydiant & menu
+
+```js
+<body>
+  <div class="background">
+  </div>
+</body>
+
+body > .background {
+  background: rgb(122, 241, 176);
+  background: linear-gradient(
+    315deg,
+    rgba(135, 206, 235, 1) 0%,
+    rgba(197, 135, 235, 1) 20%,
+    rgba(209, 255, 127, 1) 40%,
+    rgba(255, 75, 127, 1) 60%,
+    rgba(122, 241, 176, 1) 80%,
+    rgba(122, 228, 241, 1) 100%
+  );
+  position: absolute;
+  height: 100%;
+  width: 100vw;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  background-size: 500% 500%;
+  transition: all 2s ease-in-out;
+}
+```
+
+## 📅 10 juni 2023
