@@ -75,6 +75,37 @@ body > .background {
 
 IK heb deze techniek een tweede keer gebruikt voor mijn nav items. Mijn nav heeft veel lastige styling waar ik lang over heb gedaan om het goed te krijgen. Ik wilde mijn nav items perfecte vierkanten maken, dit heb ik gedaan met `aspect-ratio` dit was niet zo makkelijk als het klinkt. Ik kan nu geen tekst meer plaatsen en de background werkt niet gemakkelijk mee. IK had eerste op de nav & ul ook een `aspect-ratio` geplaatste van 5/1, dit maakte het moeilijker dat het hoefde te wezen. Het was niet makkelijk om mijn nav een responsieve design te geven (hier heb ik ook me zitten struggelen, maar ik ben blij dat het gelukt is).
 
+### @keyframe animatie
+Ik heb met `@keyframe` mijn background geanimeerd. Ik ben heel snel achter meerdere problemen gekomen die ik heb. 1 is dat mijn background niet eindigt en op nieuw begint, maar raar door blijft lopen. 2 is dat het sneller is dat de animatie tijd die ik neer zet. 3 het kan niet stil staan voor 1 minute (niet zonder moeilijke berekeningen). Ik heb het proberen laten stil staan door 1/2 present voor de eind animatie een percentage toe te voegen en deze op de vorige tijd te zeten zodat het niet beweegt, maar dit werkte niet. 
+
+```js
+@keyframes animate {
+  0%{
+    background-position: 0% 0%;
+  }
+  20%{
+    background-position: 100% 100%;
+  }
+  40%{
+    background-position: 200% 200%;
+  }
+  60%{
+    background-position: 300% 300%;
+  }
+  72%{
+    background-position: 300% 300%;
+  }
+  80%{
+    background-position: 400% 400%;
+  }
+  98%{
+    background-position: 400% 400%;
+  }
+  100%{
+    background-position: 500% 500%;
+  }
+}
+```
 
 ### animatie test hulpje
 Tijdens het maken van de animatie heb ik een tool nodig om mijn huidige tijd te zien. Dit heb ik nodig gehad om te kijken hoelang mijn animatie kayframes zijn om deze te kunne fine tunen. Ik weet dat het makkelijker kan maar ik wilde lekker snel door werken. Ik heb de volgende regel javascript gebruikt om dit te kunnen zien:
@@ -112,5 +143,6 @@ function updateDate() {
 updateDate();
 ```
 
+Na een halve dag proberen ben ik op de conclusie gekomen dat het niet kan zonder javascript. Ik heb gezien dat je met javascript een functie een duration kan geven en een interval. Hiermee zou ik een loop kunnen maken waarbij mijn css elke 1 minute een andere styling krijgt in de loop van de functie. Wanneer de functie af is laat ik het opnieuw afspelen, hiermee maak ik een vervanging voor mijn scc `keyframe`.
 
 ## 📅 10 juni 2023
