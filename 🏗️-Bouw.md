@@ -72,8 +72,8 @@ body > .background {
   transition: all 2s ease-in-out;
 }
 ```
-
-IK heb deze techniek een tweede keer gebruikt voor mijn nav items. Mijn nav heeft veel lastige styling waar ik lang over heb gedaan om het goed te krijgen. Ik wilde mijn nav items perfecte vierkanten maken, dit heb ik gedaan met `aspect-ratio` dit was niet zo makkelijk als het klinkt. Ik kan nu geen tekst meer plaatsen en de background werkt niet gemakkelijk mee. IK had eerste op de nav & ul ook een `aspect-ratio` geplaatste van 5/1, dit maakte het moeilijker dat het hoefde te wezen. Het was niet makkelijk om mijn nav een responsieve design te geven (hier heb ik ook me zitten struggelen, maar ik ben blij dat het gelukt is).
+### navigatie
+IK heb deze techniek een tweede keer gebruikt voor mijn nav items. Mijn nav heeft veel lastige styling waar ik lang over heb gedaan om het goed te krijgen. Ik wilde mijn nav items perfecte vierkanten maken, dit heb ik gedaan met `aspect-ratio` dit was niet zo makkelijk als het klinkt. Ik kan nu geen tekst meer plaatsen en de background werkt niet gemakkelijk mee. IK had eerste op de nav & ul ook een `aspect-ratio` geplaatste van 5/1, dit maakte het moeilijker dat het hoefde te wezen. Het was niet makkelijk om mijn nav een responsieve design te geven (hier heb ik ook me zitten struggelen, maar ik ben blij dat het gelukt is). Hier kan je alle commits zien die ik heb gemaakt, alle commits met responsive of nav in de naam zijn pushes geweest waar ik de nav drastisch heb verbeterd.
 
 ### @keyframe animatie
 Ik heb met `@keyframe` mijn background geanimeerd. Ik ben heel snel achter meerdere problemen gekomen die ik heb. 1 is dat mijn background niet eindigt en op nieuw begint, maar raar door blijft lopen. 2 is dat het sneller is dat de animatie tijd die ik neer zet. 3 het kan niet stil staan voor 1 minute (niet zonder moeilijke berekeningen). Ik heb het proberen laten stil staan door 1/2 present voor de eind animatie een percentage toe te voegen en deze op de vorige tijd te zeten zodat het niet beweegt, maar dit werkte niet. 
