@@ -143,6 +143,6 @@ function updateDate() {
 updateDate();
 ```
 
-Na een halve dag proberen ben ik op de conclusie gekomen dat het niet kan zonder javascript. Ik heb gezien dat je met javascript een functie een duration kan geven en een interval. Hiermee zou ik een loop kunnen maken waarbij mijn css elke 1 minute een andere styling krijgt in de loop van de functie. Wanneer de functie af is laat ik het opnieuw afspelen, hiermee maak ik een vervanging voor mijn scc `keyframe`.
+Na een halve dag proberen ben ik op de conclusie gekomen dat het niet kan zonder javascript. Ik heb opgezocht dat je met javascript een functie een duration kan geven en een interval. Hiermee zou ik een loop kunnen maken waarbij mijn css elke 1 minute een andere styling krijgt in de loop van de functie. Wanneer de functie af is laat ik het opnieuw afspelen, hiermee maak ik een vervanging voor mijn scc `keyframe`.
 
 ## 📅 10 juni 2023
