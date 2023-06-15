@@ -76,4 +76,41 @@ body > .background {
 IK heb deze techniek een tweede keer gebruikt voor mijn nav items. Mijn nav heeft veel lastige styling waar ik lang over heb gedaan om het goed te krijgen. Ik wilde mijn nav items perfecte vierkanten maken, dit heb ik gedaan met `aspect-ratio` dit was niet zo makkelijk als het klinkt. Ik kan nu geen tekst meer plaatsen en de background werkt niet gemakkelijk mee. IK had eerste op de nav & ul ook een `aspect-ratio` geplaatste van 5/1, dit maakte het moeilijker dat het hoefde te wezen. Het was niet makkelijk om mijn nav een responsieve design te geven (hier heb ik ook me zitten struggelen, maar ik ben blij dat het gelukt is).
 
 
+### animatie test hulpje
+Tijdens het maken van de animatie heb ik een tool nodig om mijn huidige tijd te zien. Dit heb ik nodig gehad om te kijken hoelang mijn animatie kayframes zijn om deze te kunne fine tunen. Ik weet dat het makkelijker kan maar ik wilde lekker snel door werken. Ik heb de volgende regel javascript gebruikt om dit te kunnen zien:
+
+```js
+const displayTime = document.querySelector(".display-time");
+// Time
+function showTime() {
+  let time = new Date();
+  displayTime.innerText = time.toLocaleTimeString("en-US", { hour12: false });
+  setTimeout(showTime, 1000);
+}
+
+showTime();
+
+// Date
+function updateDate() {
+  let today = new Date();
+
+  // return number
+  let dayName = today.getDay(),
+    dayNum = today.getDate(),
+    month = today.getMonth(),
+    year = today.getFullYear();
+
+  const months = [ "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December", ];
+  const dayWeek = [ "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday",
+  ];
+  const IDCollection = ["day", "daynum", "month", "year"];
+  const val = [dayWeek[dayName], dayNum, months[month], year];
+  for (let i = 0; i < IDCollection.length; i++) {
+    document.getElementById(IDCollection[i]).firstChild.nodeValue = val[i];
+  }
+}
+updateDate();
+```
+
+
 ## 📅 10 juni 2023
