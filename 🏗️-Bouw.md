@@ -276,4 +276,34 @@ Ik heb vandaag de eerste regel code van de API geschreven in mijn ejs bestand. D
 Vandaag heb ik veel gedaan in mijn responsive design. Ik heb mijn website responsive gemaakt voor mobile, tablet, laptop & groter. Mijn website hoeft niet voor mobile te zijn maar dit heb ik wel gemaakt, voor het geval dat een medewerken het op de telefoon wil bekijken.
 
 ## 📅 19 juni 2023
-Ik heb vandaag mijn javascript aangepast om de knoppen te laten werken. Nu kan je met de knoppen meteen springen naar de juiste pagina.
+Ik heb vandaag mijn javascript aangepast om de knoppen te laten werken. Nu kan je met de knoppen meteen springen naar de juiste pagina. Zodra je de knop indrukt gaat je naar de pagina toe en zet je de page slide uit, ook verwijder ik de timer omdat je die dan niet nodig hebt. Ik voeg veel dingen toe en verwijder net zo veel dingen waarvan ik denk dat de website er beter van word. Ik weet niet of dit zo is, dit is iets dat in overweging kan worden genomen.
+
+```js
+let pageLoopInterval;
+let timerInterval;
+
+var incomeTicker = 60;
+
+// dit zijn mijn knoppen die naar de volgende slide gaan en nextSlide uit zet.
+for (let i = 0; i < buttons.length; i++) {
+  buttons[i].addEventListener("click", () => {
+    SetPosition(i);
+    clearInterval(pageLoopInterval)
+    clearInterval(timerInterval)
+    if (nextSlide) {
+      nextSlide.hidden = true;
+    }
+  })
+
+// dit is de timer die van 60 aftelt
+timerInterval = setInterval(() => {
+  if (incomeTicker > 0) incomeTicker--;
+  document.getElementById("incomeTicker").innerHTML =
+    "Next slide: " + incomeTicker + " seconds";
+  if (incomeTicker <= 0) incomeTicker = 60;
+}, 1000);
+```
+
+
+## 📅 20 juni 2023
+Ik heb mijn code refactoring, dit heb ik gedaan om de dingen die ik niet meer gebruik weg te doen en gemakkelijker/duidelijker de laatste veranderingen (responsive design) te maken. Door dit te doen is mijn code overzichtelijker voor mij en mijn opdrachtgeven. Het is belangrijk dat het duidelijk is omdat de opdrachtgever er mogelijk mee verder gaat werken.
