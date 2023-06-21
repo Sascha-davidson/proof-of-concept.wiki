@@ -1,4 +1,4 @@
-Ik ben niet naar CSS DAY gegaan, maar ik organiseer een live stream zodat ik en mijn medestudenten deze event kunnen bekijken.
+Ik ben niet naar CSS DAY gegaan, maar ik organiseer een live stream zodat ik en mijn medestudenten deze event kunnen bekijken op school.
 
 ## CSS DAY 1
 Vandaag is er maar 1 student op school gekomen, dit is [Danique de Jong](https://github.com/Daniquedejong). Samen hebben we deels naar de stream gekeken en gewerkt aan onze opdracht. Verder is niemand op school gekommen.
