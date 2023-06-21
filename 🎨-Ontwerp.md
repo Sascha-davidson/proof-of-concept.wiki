@@ -31,3 +31,9 @@ Bij de laatste tekening zie je hoe mijn webpagina beweegt en de hoek/grade van d
 
 ### figma
 Ik heb nu de laatste tekening in figma gezet om deze beter te fiscaliseren. Ook heb ik de globale ontwerp van mijn pagina in figma gezet. deze ontwerpen kan je hier zien: https://www.figma.com/file/ZZxuetkyafKLs58ZS0OMFt/ontwerp-simplecate?type=design&node-id=0-1&t=EfCog4tqWz6yh40N-0
+
+## 📅 7 juni 2023
+### API onderzoek
+Ik heb de API van Simplicate goed zitten onderzoeken. Hun API werk met veel `id's` die worden gelinked aan alle API strings. Hiermee zou je volgensmij verschillende API strings met elkaar kunnen koppelen om verspreide data te koppelen. Hieronder laat ik een tekening zien die het duidelijk uitled:
+
+<img width="100%" alt="foto van mijn api onderzoek" src="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/f724a8a4-14e9-4410-a35e-a0695603a17c">
