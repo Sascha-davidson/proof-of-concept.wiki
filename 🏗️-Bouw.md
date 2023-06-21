@@ -274,3 +274,6 @@ Ik heb vandaag de eerste regel code van de API geschreven in mijn ejs bestand. D
 
 ## 📅 15 juni 2023
 Vandaag heb ik veel gedaan in mijn responsive design. Ik heb mijn website responsive gemaakt voor mobile, tablet, laptop & groter. Mijn website hoeft niet voor mobile te zijn maar dit heb ik wel gemaakt, voor het geval dat een medewerken het op de telefoon wil bekijken.
+
+## 📅 19 juni 2023
+Ik heb vandaag mijn javascript aangepast om de knoppen te laten werken. Nu kan je met de knoppen meteen springen naar de juiste pagina.
