@@ -191,17 +191,86 @@ pageLoopInterval = setInterval(() => {
 ```
 
 ## 📅 13 juni 2023
-test voor vul screen & nosleep
+### Connect a API
+vandaag heb ik een API toegevoegd op mijn website. Ik heb mooite gehad om de API van Simplicate te lezen zo ik heb gebruik gemaakt van postman. Met Postman kon ik gemakkelijk hun API inkijken (verschillende url controleren of data). Met postman kan je ook de benodigde javascript krijgen voor mijn ejs bestand, dit heb ik gebruikt als een basis voor mijn document.
 
-## 📅 13 juni 2023
-vraag de api op
+<img width="500" alt="foto van postman javascript" src="https://github.com/Sascha-davidson/proof-of-concept/assets/112861160/ed33bce4-5d2c-4737-bfed-bd1ab018ba4f">
 
-feature support
+```js
+//plaatst de api-key & api-secret in js (api-key & api-secret staan in `.env`)
+var myHeaders = new Headers();
+myHeaders.append("Authentication-Key", process.env.simplicateApiKey);
+myHeaders.append("Authentication-Secret", process.env.simplicateApiSecret);
+
+//link method & headers to api opvragen
+var requestGetOptions = {
+  method: "GET",
+  headers: myHeaders,
+};
+
+// hier vraag ik de api op
+let apiOrganizations;
+fetch(baceUrl + crm + organizations, requestGetOptions)
+  .then((response) => response.text())
+  .then((response) => {
+    apiOrganizations = JSON.parse(response);
+  })
+  .catch((error) => {
+    console.log("error: " + error);
+  });
+```
 
 ## 📅 14 juni 2023
-verbeterde responsive nav (onodige apectratio verwijderen)
-eerste toevoeging van de api
-content page + responsive design
+Vandaag heb ik de nav die ik heb gemaakt beter responsieve gemaakt, ook heb ik mijn nav iets anders geschreven waardoor het makkelijker te bewerken is.
+
+Ik heb vandaag de eerste regel code van de API geschreven in mijn ejs bestand. Dit heb ik gedaan voor de verjaardag pagina:
+
+```js
+  <div class="content-box-1 content">
+    <div class="content-title">
+      <h2>Verjaardag</h2>
+    </div>
+    <% apiPerson.data.forEach(data=> { %>
+      <div class="person-container">
+        <div class="person-avatar">
+          <% if (data.avatar) { %>
+            <svg version="1.1" x="0px" y="0px" viewBox="0 0 100 100" xml:space="preserve">
+              <path class="st0"
+               d="M70.2,39c0,11.2-9.1,20.4-20.4,20.4S29.5,50.2,29.5,39c0-11.2,9.1-20.4,20.4-20.4S70.2,27.8,70.2,39z" />
+
+               <path class="st0" d="M55.2,80.7C55.2,80.6,55.3,80.6,55.2,80.7L55.2,80.7z" />
+               <path class="st0" d="M50,0C22.4,0,0,22.4,0,50c0,12.6,4.7,24.7,13.3,33.9c0,0,0.1,0.1,0.1,0.2l0,0c4.7,5,10.2,9,16.5,11.7
+	       c6.3,2.8,13.1,4.2,20,4.2h0.1c6.9,0,13.5-1.4,19.8-4.1c6.3-2.7,11.9-6.7,16.6-11.7c0,0,0.1-0.1,0.1-0.1c8.7-9.3,13.4-21.4,13.4-34
+	       C100,22.4,77.6,0,50,0z M4,50C4,24.6,24.6,4,50,4s46,20.6,46,46c0,10.5-3.5,20.6-10.1,28.7c-2.5-6.9-8.4-14.4-22.1-17.4
+	       c-0.3-0.1-0.7-0.1-1-0.1c-0.8,0-1.6,0.2-2.3,0.6c-3.2,1.7-6.9,2.6-10.5,2.6h-0.2c-5.4,0-9.2-1.8-10.6-2.6c-1-0.6-2.2-0.8-3.4-0.5
+	       h0c-13.5,2.9-19.4,10.4-22,17.2C7.5,70.4,4,60.4,4,50z M55.2,80.7C55.2,80.6,55.3,80.6,55.2,80.7L55.2,80.7z" />
+            </svg>
+          <% } else { %>
+            <%= data.avatar.initials %>
+          <% } %>
+        </div>
+        <div class="person-birth-day">
+          <% if (data.full_name) { %>
+            <p>
+              <%= data.full_name %>
+              <% } else { %>
+                no name
+              <% } %>
+              <b>20 jaar</b>
+            </p>
+            <span class="age">
+              is jarig op:
+              <% if (data.date_of_birth) { %>
+                <%= data.date_of_birth.slice(8, 10) %>-<%= data.date_of_birth.slice(6, 7) %>-<%= data.date_of_birth.slice(0, 4) %>
+                <% } else { %>
+                  prive
+                <% } %>
+            </span>
+        </div>
+      </div>
+    <% }) %>
+  </div>
+```
 
 ## 📅 15 juni 2023
-mobile, tablet & desktop responsive verbetering
+Vandaag heb ik veel gedaan in mijn responsive design. Ik heb mijn website responsive gemaakt voor mobile, tablet, laptop & groter. Mijn website hoeft niet voor mobile te zijn maar dit heb ik wel gemaakt, voor het geval dat een medewerken het op de telefoon wil bekijken.
