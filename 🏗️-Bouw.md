@@ -146,7 +146,49 @@ updateDate();
 Na een halve dag proberen ben ik op de conclusie gekomen dat het niet kan zonder javascript. Ik heb opgezocht dat je met javascript een functie een duration kan geven en een interval. Hiermee zou ik een loop kunnen maken waarbij mijn css elke 1 minute een andere styling krijgt in de loop van de functie. Wanneer de functie af is laat ik het opnieuw afspelen, hiermee maak ik een vervanging voor mijn scc `keyframe`.
 
 ## 📅 10 juni 2023
-werkende animatie
+Met javascript heb ik een functie kunnen maken die elke 60 seconden mijn CSS styling aanpast. Mijn HTML elementen moeten een andere css waardes krijgen, dit doe ik door een let te maken waar ik de percentage van de verandering in plaats (als een lijst). Nu kan ik elke 60 seconden door deze lijst heen lopen tot dat we bij het einden zijn. Wanneer het aan de einde is verandert mijn styling terug naar de eerste lijst item `0`. Dit is een loop die zich blijft herhalen. Ik kan de pagina langer het zelfde laten door de `pageLoopInterval` langer te laten duren, zoals bijvoorbeeld van 60000 naar 120000 (het staat in milliseconden), dat zou het nu 2 minuten moeten wezen.
+
+```js
+// al mijn HTML elementen
+const menuBackground = document.querySelector(`body nav .background`);
+const background = document.querySelector(`body > .background`);
+const content = document.querySelector(`.content-container`);
+
+// al mijn CSS styling waardes
+let backgoundPositions = [0, 50, 100,];
+let contentPositions = [-0, -33.33, -66.66,];
+let currentPosition = 0;
+let menuBackgroundPositions = [0, 100, 200,];
+
+// functie die mijn HTML elementen optellend CSS laat oplopen (voort de functie uit)
+function NextPosition() {
+  currentPosition += 1;
+  if (currentPosition >= backgoundPositions.length) currentPosition = 0;
+  UpdateBackgroundPosition();
+}
+
+// voort de functie uit
+function SetPosition(newpostion) {
+  currentPosition = newpostion;
+  UpdateBackgroundPosition();
+}
+
+// Dit is de stijling die word toegepast elke 60 seconden
+function UpdateBackgroundPosition() {
+  // Mijn background die een andere styling krijgt
+  background.style.backgroundPosition = backgoundPositions[currentPosition] + `% ` + backgoundPositions[currentPosition] + `%`;
+  // Mijn menu background die een andere styling krijgt
+  menuBackground.style.transform = "translateX(" + menuBackgroundPositions[currentPosition] + "%)";
+  // content block die een andere styling krijgt
+  content.style.transform = "translateX(" + contentPositions[currentPosition] + "%)";
+}
+
+// Deze loopt door mijn function lijst elke 60 seconden,
+// als dit gebeurt dan telt het de stijging op tot dat het ge-refresh word.
+pageLoopInterval = setInterval(() => {
+  NextPosition();
+}, 60000);
+```
 
 ## 📅 13 juni 2023
 test voor vul screen & nosleep
